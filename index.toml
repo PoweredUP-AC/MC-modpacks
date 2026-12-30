@@ -2061,6 +2061,10 @@ file = "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
 hash = "5f3c8d752c2e0464eca8c9527d8ffe498129fd37a2fe86a266b64c98371763b1"
 
 [[files]]
+file = "mods/Design-n-Decor-1.21.1-2.2b.jar"
+hash = "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f"
+
+[[files]]
 file = "mods/EMIProfessions-neoforge-1.21.1-1.0.3.jar"
 hash = "69e11dce3193422e0b6edb27d7d50d36e30bec3e85e1a515bf81ca0d69baa44e"
 
@@ -2088,6 +2092,18 @@ hash = "a2c3851d1fcbdd2e116d15c79d916b508b8ae0f117bda05a5de90446f1b63265"
 file = "mods/advancement-plaques.pw.toml"
 hash = "925868d37e4696c59df77549f9e64207780d4655219fd5cfc0b187df302d45f8"
 metafile = true
+
+[[files]]
+file = "mods/aeroconnectedfluidvessel-1.0.0.jar"
+hash = "5ad563a5b693a17e448842190a3256bdb011de1d40f68e8a52c8baa116377aa7"
+
+[[files]]
+file = "mods/aerocopycats-1.1.1.jar"
+hash = "3199c2afddb6eea98f041ea9a36aed71542213aedf0fdd0da21f6be4a1e72ae8"
+
+[[files]]
+file = "mods/aeroencasedpipe-1.0.7.jar"
+hash = "1791aa8ca581a0bbfaec604ca4ac1acd4cccb77345adfad5660e86aa3f11ccb4"
 
 [[files]]
 file = "mods/alexs-caves-unofficial-port.pw.toml"
@@ -2229,6 +2245,10 @@ hash = "3a0f7208a7863c154b7dbc6418c4686a7e5956444d6f9b05d9a33b0393cbafef"
 metafile = true
 
 [[files]]
+file = "mods/climbable_ropes-2.1.1.jar"
+hash = "2094081bb1b7f9647955570f190e697dc713eb25f36a028a5a02e461c75d281e"
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "22286fa216349c0767808903a0a38662857d2adee54950a18cbf26c167a06029"
 metafile = true
@@ -2273,11 +2293,6 @@ hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
 metafile = true
 
 [[files]]
-file = "mods/copycats-aeronautics-weight.pw.toml"
-hash = "5e3e1807657a50181a5001027c888474c3b2852623cdb3f72b71cf10f49a0208"
-metafile = true
-
-[[files]]
 file = "mods/copycats.pw.toml"
 hash = "b3de57718d132437264c51deea210fab32271bceb1669f45f7fdabcf25be9579"
 metafile = true
@@ -2302,39 +2317,8 @@ hash = "97283f14352e610f997bcd3dc59e0c7eb59c86e4cca78a20909fd7809a970d02"
 metafile = true
 
 [[files]]
-file = "mods/create-aeronautics-and-connected-fluid-vessel.pw.toml"
-hash = "2d9a9a85659d182c402ea444c31e0422c99aa8e69e4c4875ad4939d2d3b439a5"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-climbable-ropes.pw.toml"
-hash = "73aab56b5a698c35806093436703eab84556561482e6ee422cc39283b65fde78"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-encased-fluid-pipes.pw.toml"
-hash = "d8b9a2becd66f9b784c8f4e05c5631cb23308b0f5f50125a23fb70bde7e2c08b"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "d61f777d6fd598fbdfcc07dfeb347c4a57f1dbc3081f77bb46ab09cb58f7caf6"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-transmission-linkage.pw.toml"
-hash = "6c39c1979ff1afd369c600a5879ea5fae8866a29e2745a2426c12afce118e62a"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics.pw.toml"
-hash = "18b3bb82c19b94650320ad735ed4c033c9831e42ebf5abebca58d12f638807a8"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronauticstoolgun.pw.toml"
-hash = "32c8ab92ba0a7d1c45b8d11c3cd14a22cb0af15dfd9827ab15ee8a8c3ea0c079"
-metafile = true
+file = "mods/create-aeronautics-bundled-1.21.1-1.3.1.jar"
+hash = "b531dbe1081ee354f6e47ba4e0443b9caa648dfb8c82013a591a20836245bd84"
 
 [[files]]
 file = "mods/create-alloyed.pw.toml"
@@ -2388,11 +2372,6 @@ hash = "b012a61ed9c7aa25cd11d9c497a940d608f92830c4fe0442cc74b757ce94a45f"
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "900880f684238d2489dc6859c354abc7b145c617dbdac42e1873604632b9c831"
-metafile = true
-
-[[files]]
-file = "mods/create-design-n-decor.pw.toml"
-hash = "1c4ef917261df03afd366b0c34307ee0fa06374b52b8e88378ce7205ab58d4e1"
 metafile = true
 
 [[files]]
@@ -2456,6 +2435,14 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
+file = "mods/create_aeronautics_toolgun-0.3.6.jar"
+hash = "57db4e5b8e52c208a73764a5d0c8bc70fc61a62b96349e12b092dcd0b344874a"
+
+[[files]]
+file = "mods/create_aeronautics_transmission_linkage-0.2.7.jar"
+hash = "d64d2b6aeec3ab12bfd9bf5e3dc32ea40b80e2da0e63dbeb783cfc6f24b54570"
+
+[[files]]
 file = "mods/create_radar_firearc-1.0.0.jar"
 hash = "de67f6dc4177a5b5f0e34ab32748d98897b66e896248256ed1782f2ead2ca6e2"
 
@@ -2480,6 +2467,10 @@ hash = "5bd847fa3ee45270650907fa9b75f351ead752fe8b1d6ab019ea11365f41f3c5"
 [[files]]
 file = "mods/createbacktanktrims-1.2.0.jar"
 hash = "d61be5475537b04efa84b756b8286e222e9055782fd811447392b86e553b3848"
+
+[[files]]
+file = "mods/createthrusters-bundled-V1.1.3.jar"
+hash = "fea408b24feeb49dc85ba4b4378e9dda2dad239fc2607dc20f6477e28fe2d592"
 
 [[files]]
 file = "mods/creativecore.pw.toml"
@@ -2838,9 +2829,8 @@ hash = "df7ba5fcc9f4e584e3dc1e0f17da8a0b18dc1e7925167557220defb43cc08718"
 metafile = true
 
 [[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "5de9db0e10c89eae874a1af537cb3738eee5e9ddaf1daa7ba96a8b3d571a2668"
-metafile = true
+file = "mods/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar"
+hash = "a8705202193813de291195ad6bbd03101c4ddc1ab2878aadb018ab92f903999f"
 
 [[files]]
 file = "mods/oxide-1.21.1-0.2.0-neoforge.jar"
@@ -2931,11 +2921,6 @@ hash = "c62b51a8248d15e3cb63880ac123a92dd6a67973a1eafc4c4cb09f3f74481f78"
 metafile = true
 
 [[files]]
-file = "mods/sable-cleanup.pw.toml"
-hash = "1c58b40f5c2fe60278fdff9a813dbf4dd8c101231a7055b877b2e0e2afc01def"
-metafile = true
-
-[[files]]
 file = "mods/sable-physics-compat.pw.toml"
 hash = "785cb5e2c385cdf779f3ced160e0ca85a2d12f139240ed5cee86242efd5ba565"
 metafile = true
@@ -2948,6 +2933,10 @@ metafile = true
 [[files]]
 file = "mods/sable_player_ragdoll-1.21.1-0.7.5.jar"
 hash = "69611deff1c2b18ae0ae7dbaea24cc14f4b69f0368297653933ae9b33adf2d2b"
+
+[[files]]
+file = "mods/sablecleanup-0.3.0.jar"
+hash = "2d8c1a7ccae23a3ed90e2b5743e23f8745bcf7df0fda18c67263b2f3a05e8308"
 
 [[files]]
 file = "mods/scalable-cats-force.pw.toml"
@@ -2975,9 +2964,8 @@ hash = "0d76b6f0f8b2cbe44931c7094c416aab1d1534c47cbee499f01c546e5e09b42b"
 metafile = true
 
 [[files]]
-file = "mods/skin-layers-3d.pw.toml"
-hash = "d2849a029418dd88ed2e82d2a91eedafc39d1eee74b8a0dfad01418abb149069"
-metafile = true
+file = "mods/skinlayers3d-neoforge-1.11.2-mc1.21.1.jar"
+hash = "21724b7f676696f8d3716142406440adba9e63fc6519eeadc2b7ee8aae64c760"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
