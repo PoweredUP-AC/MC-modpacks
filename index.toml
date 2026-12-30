@@ -3168,6 +3168,10 @@ hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
 
 [[files]]
+file = "resourcepacks/LowOnFire v26.2§8.zip"
+hash = "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67"
+
+[[files]]
 file = "resourcepacks/fusion-connected-blocks.pw.toml"
 hash = "942b34e75be36a1d29a84f5883ef900ef1d1fb93ea065bdc5877351f4334281b"
 metafile = true
@@ -3180,11 +3184,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/fusion-stacking-items.pw.toml"
 hash = "0f29b597c6bbd952546109cc1ce4f5bdc09cef9c4ca9ad056e70c8705a750a40"
-metafile = true
-
-[[files]]
-file = "resourcepacks/low-on-fire.pw.toml"
-hash = "c25b9e8f402a4ce1ea9f425527333a11d743ba8820abbcccaf5894b94a99249c"
 metafile = true
 
 [[files]]
