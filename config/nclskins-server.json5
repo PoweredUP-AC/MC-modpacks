@@ -1,0 +1,18 @@
+{
+  "realtimeRefresh": {
+    // Update your skin for other players without reconnecting after a confirmed official skin or cape change. Changing this value requires a server restart.
+    "enabled": true,
+
+    // Allow refreshes for connections verified by a trusted proxy forwarding adapter. This does not enable ordinary offline-mode connections.
+    "trustedProxyForwarding": false,
+
+    // Maximum number of simultaneous official profile lookups.
+    "maxConcurrentLookups": 2,
+
+    // Average number of official profile lookups started per second.
+    "lookupRatePerSecond": 10.0,
+
+    // Maximum burst of official profile lookups.
+    "lookupBurst": 20
+  }
+}

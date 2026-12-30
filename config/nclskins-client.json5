@@ -1,0 +1,14 @@
+{
+  "menuPreview": {
+    // Show the clickable NCL Skins player preview on the title screen.
+    "titleScreen": true,
+
+    // Show the clickable NCL Skins player preview in the pause menu.
+    "pauseMenu": true
+  },
+
+  "storage": {
+    // Open the system folder picker in the currently selected NCL Skins data directory. Reset this option to use the operating system default. Changing this value requires a game restart. Existing data is not moved or deleted.
+    "dataDirectory": ""
+  }
+}

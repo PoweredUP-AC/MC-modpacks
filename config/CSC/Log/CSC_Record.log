@@ -1,0 +1,56 @@
+2026-08-21 16:12:55 [INFO] CSC is loading...   Success！
+2026-08-21 16:14:57 [INFO]    _____  _____  _____ 
+2026-08-21 16:14:57 [INFO]   / ____|/ ____|/ ____|
+2026-08-21 16:14:57 [INFO]  | |    | (___ | |        [CSC] Version: v2.27.43
+2026-08-21 16:14:57 [INFO]  | |     \___ \| |        Minecraft Version: 1.21.1 neoforge
+2026-08-21 16:14:57 [INFO]  | |____ ____) | |____    Problem/Feedback: Discord: https://discord.gg/rQV5JPauY7
+2026-08-21 16:14:57 [INFO]   \_____|_____/ \_____|
+2026-08-21 16:14:57 [INFO]                        
+2026-08-21 16:14:57 [INFO] Security notice: Mod id whitelist mode is enabled. This feature restricts printing blocks from mods outside the whitelist to reduce the risk of blueprint vulnerabilities from unknown mods.
+If the administrator already understands this security notice, disable the notice with: /csc notice whitelistid off
+Control mod id whitelist mode: /csc mode whitelistid on|off
+Open config/CSC/config.toml for more detailed configuration.
+2026-08-21 16:15:28 [INFO]  Reloading configuration--
+2026-08-21 16:15:28 [INFO]  Configuration loaded
+2026-08-21 16:15:44 [INFO]  Reloading configuration--
+2026-08-21 16:15:44 [INFO]  Configuration loaded
+2026-08-21 16:21:48 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test2.nbt
+2026-08-21 16:21:48 [INFO] Meow, output schematic item list!
+2026-08-21 16:21:48 [INFO] ID: createbigcannons:fuzed_block, Count: 1
+2026-08-21 16:21:48 [INFO] bibi~ scan success time consume：14 ms
+2026-08-21 16:23:38 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test2(1).nbt
+2026-08-21 16:23:38 [INFO] Meow, output schematic item list!
+2026-08-21 16:23:38 [INFO] ID: minecraft:air, Count: 1
+2026-08-21 16:23:38 [INFO] bibi~ scan success time consume：3 ms
+2026-08-21 16:24:57 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test2(1).nbt
+2026-08-21 16:24:57 [INFO] Meow, output schematic item list!
+2026-08-21 16:24:57 [INFO] bibi~ scan success time consume：1 ms
+2026-08-21 16:33:18 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test2.nbt
+2026-08-21 16:33:18 [INFO] Meow, output schematic item list!
+2026-08-21 16:33:18 [INFO] ID: createbigcannons:he_shell, Count: 1
+2026-08-21 16:33:18 [INFO] bibi~ scan success time consume：1 ms
+2026-08-21 16:35:41 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test3.nbt
+2026-08-21 16:35:41 [INFO] Meow, output schematic item list!
+2026-08-21 16:35:41 [INFO] ID: createbigcannons:fuzed_block, Count: 1
+2026-08-21 16:35:41 [INFO] bibi~ scan success time consume：1 ms
+2026-08-21 16:35:53 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/test2.nbt
+2026-08-21 16:35:53 [INFO] Meow, output schematic item list!
+2026-08-21 16:35:53 [INFO] ID: createbigcannons:he_shell, Count: 1
+2026-08-21 16:35:53 [INFO] bibi~ scan success time consume：1 ms
+2026-08-21 16:36:45 [INFO] thread run！goal =》./schematics/uploaded/Powered_UP_/full_charge.nbt
+2026-08-21 16:36:45 [INFO] Meow, output schematic item list!
+2026-08-21 16:36:45 [INFO] ID: createbigcannons:fuzed_block, Count: 8
+2026-08-21 16:36:45 [INFO] ID: createbigcannons:powder_charge, Count: 32
+2026-08-21 16:36:45 [INFO] bibi~ scan success time consume：3 ms
+2026-08-21 16:37:54 [INFO] CSC close completely, thanks for using!
+2026-08-21 16:46:41 [INFO] CSC is loading...   Success！
+2026-08-21 16:58:16 [INFO]    _____  _____  _____ 
+2026-08-21 16:58:16 [INFO]   / ____|/ ____|/ ____|
+2026-08-21 16:58:16 [INFO]  | |    | (___ | |        [CSC] Version: v2.27.43
+2026-08-21 16:58:16 [INFO]  | |     \___ \| |        Minecraft Version: 1.21.1 neoforge
+2026-08-21 16:58:16 [INFO]  | |____ ____) | |____    Problem/Feedback: Discord: https://discord.gg/rQV5JPauY7
+2026-08-21 16:58:16 [INFO]   \_____|_____/ \_____|
+2026-08-21 16:58:16 [INFO]                        
+2026-08-21 17:21:11 [INFO]  Reloading configuration--
+2026-08-21 17:21:11 [INFO]  Configuration loaded
+2026-08-21 17:24:52 [INFO] CSC close completely, thanks for using!

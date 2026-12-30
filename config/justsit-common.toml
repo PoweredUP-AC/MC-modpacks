@@ -1,0 +1,76 @@
+#Root y position in sitting pose
+# Default: -0.6000000238418579
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rootyposition = -0.6000000238418579
+#Head x rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+headxrot = 0.0
+#Head y rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+headyrot = 0.0
+#Head z rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+headzrot = 0.0
+#Body x rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+bodyxrot = 0.0
+#Body y rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+bodyyrot = 0.0
+#Body z rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+bodyzrot = 0.0
+#RightArm x rotation in sitting pose
+# Default: -0.6200000047683716
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightarmxrot = -0.6200000047683716
+#RightArm y rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightarmyrot = 0.0
+#RightArm z rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightarmzrot = 0.0
+#LeftArm x rotation in sitting pose
+# Default: -0.6200000047683716
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftarmxrot = -0.6200000047683716
+#LeftArm y rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftarmyrot = 0.0
+#LeftArm z rotation in sitting pose
+# Default: 0.0
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftarmzrot = 0.0
+#RightLeg x rotation in sitting pose
+# Default: -1.4600000381469727
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightlegxrot = -1.4600000381469727
+#RightLeg y rotation in sitting pose
+# Default: 0.3100000023841858
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightlegyrot = 0.3100000023841858
+#RightLeg z rotation in sitting pose
+# Default: 0.07800000160932541
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+rightlegzrot = 0.07800000160932541
+#LeftLeg x rotation in sitting pose
+# Default: -1.4600000381469727
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftlegxrot = -1.4600000381469727
+#LeftLeg y rotation in sitting pose
+# Default: -0.3100000023841858
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftlegyrot = -0.3100000023841858
+#LeftLeg z rotation in sitting pose
+# Default: -0.07800000160932541
+# Range: -3.4028234663852886E38 ~ 3.4028234663852886E38
+leftlegzrot = -0.07800000160932541

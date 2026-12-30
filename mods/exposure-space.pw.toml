@@ -1,0 +1,13 @@
+name = "Exposure: Space"
+filename = "exposure-space-neoforge-1.2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cf9bcaba44f64f34393a284405bec21b5337cbcb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8616201
+project-id = 1580159

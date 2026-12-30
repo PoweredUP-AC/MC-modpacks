@@ -1,0 +1,13 @@
+name = "Large Fluid Tank"
+filename = "largefluidtank-neoforge-21.1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6acb9af2a57abc9cf4784300f9a1461ae633235"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6032344
+project-id = 291006

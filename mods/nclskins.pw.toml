@@ -1,0 +1,13 @@
+name = "NCL Skins"
+filename = "nclskins-1.0.0-beta.1+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4c41f51f95f5a78038c93c9b7ed35e44137f03bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8625042
+project-id = 1637371
