@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "README.md"
-hash = "bff6e8c468392b1271119558a9e5d8bb78099e426b79e1ce413dfd079cc53246"
-
-[[files]]
 file = "config/CFMS.toml"
 hash = "cc3b605c9c141e9a27cdfc0e513d26591d005829d6f01a08311471587f4ff0e1"
 
