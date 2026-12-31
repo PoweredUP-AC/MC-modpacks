@@ -2597,7 +2597,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi-for-create.pw.toml"
-hash = "8b86b6aeeb27dc6e110e76176184eda8e0a2addc7c7932095d053925ab3a1fc3"
+hash = "09acd0f1cfb4dcb38ae9059f32f3db645539f8c5f23f71865def21726245e661"
 metafile = true
 
 [[files]]
@@ -2996,7 +2996,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13-beta.2+mc1.21.1.pw.toml"
-hash = "c74f5fd022c733cc29183536fdf2c5a79b1e5bbd1434c4b0a544a1b079e816e3"
+hash = "0abe596bcbcf76ca42f9f242469314d0684eefb694210cf499aa2e15dceb6723"
 metafile = true
 
 [[files]]
