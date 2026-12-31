@@ -2276,11 +2276,6 @@ hash = "870a82e6595d66c3c7b88af4e3b53574203d473fef6183ce0697c32fa964c5b8"
 metafile = true
 
 [[files]]
-file = "mods/automodpack-mc1.21.1-neoforge-4.0.6.pw.toml"
-hash = "f17ee49209962fc9ac1c8780d4d79661d270eb005d1a833c30b924b74f6451c4"
-metafile = true
-
-[[files]]
 file = "mods/baguettelib-1.21.1-NeoForge-2.0.3.pw.toml"
 hash = "b7b0c6033d942a30bbc771abcb90b20a39ace53e4fcce392ac44afac44f2e2be"
 metafile = true
@@ -2957,11 +2952,6 @@ metafile = true
 [[files]]
 file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.pw.toml"
 hash = "8536e55599bc1b8cc7f70e6cad1cc7b4d60944f328161f91dcc482fd872ec16f"
-metafile = true
-
-[[files]]
-file = "mods/rolling-tones-0.2.1.pw.toml"
-hash = "1ea8e980048ed0cfdc06a593b9a82d64ee4c8f155d21b9ab727c5aca5d17ea54"
 metafile = true
 
 [[files]]
