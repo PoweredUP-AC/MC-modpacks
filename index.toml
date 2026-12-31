@@ -1662,7 +1662,7 @@ hash = "a1934a76de70de73fce91b89835ee6687110ae3898b3ba4850618094dfe300ca"
 
 [[files]]
 file = "config/simplebackups-common.toml"
-hash = "d105088efa3b65d38b74cc7a9dc7b08a603dd4f80d3e17e256c2116efef38be4"
+hash = "112f71d16d94d9462fc52f760d483b95a65a19ca50b44e80991a2f6ccfc89260"
 
 [[files]]
 file = "config/simplebackups-server.toml"
