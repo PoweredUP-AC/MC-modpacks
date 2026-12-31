@@ -1,0 +1,13 @@
+name = "cfms-1.0.0"
+filename = "cfms-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qPtzxQTN/versions/EuC0Q3kW/cfms-1.0.0.jar"
+hash-format = "sha512"
+hash = "6f1f4f09ec5bdd5b77da357d8dc796a03d2b3e9ea222edfaa0f1074f22cf826075d9b36a4d9f583fa218e7f4aa533fc4ede4658662a2dbdd980b4f1b778e6f5d"
+
+[update]
+[update.modrinth]
+mod-id = "qPtzxQTN"
+version = "EuC0Q3kW"

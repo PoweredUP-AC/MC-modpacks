@@ -1,0 +1,13 @@
+name = "rolling-tones-0.2.1"
+filename = "rolling-tones-0.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eMSbM34C/versions/isKjPDLL/rolling-tones-0.2.1.jar"
+hash-format = "sha512"
+hash = "eedca6a9a83e11c76cadff3cdf49c160accc248085f05593bc542a3a95b6385b4ce6d8ec2424f98ccdfc48963f29cba7478207fab62655c7d717f3b2b6cebf5a"
+
+[update]
+[update.modrinth]
+mod-id = "eMSbM34C"
+version = "isKjPDLL"

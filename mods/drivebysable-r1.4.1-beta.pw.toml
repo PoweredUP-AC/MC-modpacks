@@ -1,0 +1,13 @@
+name = "drivebysable-r1.4.1-beta"
+filename = "drivebysable-r1.4.1-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rrNGnYXg/versions/2MRMws29/drivebysable-r1.4.1-beta.jar"
+hash-format = "sha512"
+hash = "8283d04f911c9eebebfad45afbd2af305db6ddc71a8d967bdca986a5d972580efdc501b4bbf0288c48b332169b0ccf3a7dc7b6d57f6f480a61cc7acadbfb9ecb"
+
+[update]
+[update.modrinth]
+mod-id = "rrNGnYXg"
+version = "2MRMws29"

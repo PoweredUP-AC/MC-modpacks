@@ -1,0 +1,13 @@
+name = "better_mob_combat_reimagined-1.1.10"
+filename = "better_mob_combat_reimagined-1.1.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZMyutZkx/versions/m3pKODvs/better_mob_combat_reimagined-1.1.10.jar"
+hash-format = "sha512"
+hash = "e742c14aae47c50292b10fceb64dec1b393107bb66546a99cf202007fa5b18ea9cd9f082f62a459e124205479a85998b2dcf78d5bf3ad40593fe500dbb0a53ca"
+
+[update]
+[update.modrinth]
+mod-id = "ZMyutZkx"
+version = "m3pKODvs"

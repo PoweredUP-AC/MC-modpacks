@@ -1,0 +1,13 @@
+name = "compact-chat-1.21.1-neoforge-3.1.0"
+filename = "compact-chat-1.21.1-neoforge-3.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/w2SFICvx/versions/fUJy3Jnx/compact-chat-1.21.1-neoforge-3.1.0.jar"
+hash-format = "sha512"
+hash = "87dc7c0de4ca0339f9386860b989ad403c65b9d90a2d1d916ae17a908bd5f98a941438ab4270593582c0c157fe2d0566b94799905656e41b0f26db06632776b9"
+
+[update]
+[update.modrinth]
+mod-id = "w2SFICvx"
+version = "fUJy3Jnx"
