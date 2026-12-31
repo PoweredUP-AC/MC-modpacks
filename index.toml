@@ -9,16 +9,8 @@ file = "config/CFMS.toml"
 hash = "cc3b605c9c141e9a27cdfc0e513d26591d005829d6f01a08311471587f4ff0e1"
 
 [[files]]
-file = "config/CSC/CSC_Warn.log"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/CSC/Data/variables.data"
 hash = "832db23eea4217c30e07f3412fb6e005ae98c6f098c8e70bf229bf695c7fe964"
-
-[[files]]
-file = "config/CSC/Log/CSC_Record.log"
-hash = "092b2295a74a199d3a773109d9512f1a5412aea2bff2db3fed831ab83abb06db"
 
 [[files]]
 file = "config/CSC/backup/Powered_UP_/2026_08_21_16_21test2.nbt"
@@ -529,14 +521,6 @@ file = "config/ambientsounds-client.json"
 hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
 [[files]]
-file = "config/amendments-client-1.toml.bak"
-hash = "303629f43e50c418095da5a97230a09a4df35ecf122a107fe60ce74a0ad6e635"
-
-[[files]]
-file = "config/amendments-client-2.toml.bak"
-hash = "24601d437e897766a2efc9309269bb82d51f3fb43c7bc3150cc073068a34acbb"
-
-[[files]]
 file = "config/amendments-client.toml"
 hash = "fa792b8bb1777b9feda3cdce842082e430812f8157b7b0ed9f763d501ba5dc21"
 
@@ -965,10 +949,6 @@ file = "config/create_dragons_plus-common.toml"
 hash = "8f6fb30e56b4eec815d02127682717d9846a724dcd7d77ca8309aa7300498d22"
 
 [[files]]
-file = "config/create_dragons_plus-server-1.toml.bak"
-hash = "690d2f38456d0c23d3ed246e50251e8ac9f6a465f96dc7e58cda234256f4f189"
-
-[[files]]
 file = "config/create_dragons_plus-server.toml"
 hash = "795092d792196127eb8c77ec66839b688d7cca38629825984c17afd9e02baf68"
 
@@ -1213,14 +1193,6 @@ file = "config/doubledoors.json5"
 hash = "ed3b25678a185a7c560868e047b60ffd7d7bf9b13d3a45cc5c056f5cfd5b088e"
 
 [[files]]
-file = "config/drivebysable-common-1.toml.bak"
-hash = "2b0b384670b66406cbae885a7c723edc58822ce9bef7dd3bc805388766ba5d64"
-
-[[files]]
-file = "config/drivebysable-common-2.toml.bak"
-hash = "7ee3c29cadd43f269a5a0301e24fe70e0ebc1fd3f733745bf4511282a0555345"
-
-[[files]]
 file = "config/drivebysable-common.toml"
 hash = "cc837ef7b49c65503cd3776c6306dba8a2e88be53be3e7bbfe0e8e8906bca369"
 
@@ -1361,10 +1333,6 @@ file = "config/fluidtank-common.toml"
 hash = "a5e95537eb854993997f11d7bdfbec840b9b8a0e3d89675f984a2962b71a26d5"
 
 [[files]]
-file = "config/flywheel-client-1.toml.bak"
-hash = "cf802bcdb805f78b2254eca13ab89f0d36a2404124eeb4e743019f011c981807"
-
-[[files]]
 file = "config/flywheel-client.toml"
 hash = "c631b7697fd7bbcc424b89f90f40aa979a0b9cf9521cd866c4f1353a269f0e27"
 
@@ -1501,18 +1469,6 @@ file = "config/loadsupport.toml"
 hash = "d1bffb7e894d20cb5ce3c0cf0c25c5c19d5346c0faacc3506df6c1cbc41ecb66"
 
 [[files]]
-file = "config/mod_menu-client-1.toml.bak"
-hash = "3dc335c625971fa8fe7f9b9f77e99a1e7c97de186b7d5f61c159e2318021c970"
-
-[[files]]
-file = "config/mod_menu-client-2.toml.bak"
-hash = "4e555190e116184e14cec380dcdd059d88e931cce4c7545be5e0b16791781fa3"
-
-[[files]]
-file = "config/mod_menu-client-3.toml.bak"
-hash = "53a905a2c655de7c27fac4ca83da1878300b23b605778de2cda815f80da86e9f"
-
-[[files]]
 file = "config/mod_menu-client.toml"
 hash = "4e555190e116184e14cec380dcdd059d88e931cce4c7545be5e0b16791781fa3"
 
@@ -1543,14 +1499,6 @@ hash = "cd6e0f100089b022189b3c492ef77d3edcc243966f1779c13dc1a86be2fe9cd8"
 [[files]]
 file = "config/mods_optimizer/mods-database.json.sha256"
 hash = "0c04038f0341f9a129de9c8b12ad3b518e13c4fdaa2211943b0894399e4951e9"
-
-[[files]]
-file = "config/moonlight-client-1.toml.bak"
-hash = "80f2944427b2d222c6182d33396fe3458728135ee0d15f8bd3ae59f9a0c895a4"
-
-[[files]]
-file = "config/moonlight-client-2.toml.bak"
-hash = "f304723bb9b23c030cae5abe6f8bbdfa4ad7f1f93aa675bd48f28fae226480dc"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -1761,10 +1709,6 @@ file = "config/sophisticatedbackpacks-common.toml"
 hash = "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6"
 
 [[files]]
-file = "config/sophisticatedbackpacks-server-1.toml.bak"
-hash = "d9fc1c102c5f093480803536484a709c3423f4e357a29fee78665e8492c03a96"
-
-[[files]]
 file = "config/sophisticatedbackpacks-server.toml"
 hash = "0dc42ca5fc65afe2269cdb7cb8be4f48d9a48810b03c4f2b7f68721a532e151b"
 
@@ -1857,16 +1801,8 @@ file = "config/ssrd-common.toml"
 hash = "4438e5629fb4972a1828670c8b0bf7823c675c36597193a698e02110bd679707"
 
 [[files]]
-file = "config/supplementaries-client-1.toml.bak"
-hash = "ba415444db23bca55d57ab6898858fdd76dfe6ff07652b13aec775418848848a"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "6d405dc3819264e269bc4f9ab5a1df24d85a2c94e84761849815d483a3950a46"
-
-[[files]]
-file = "config/supplementaries-common-1.toml.bak"
-hash = "a788e299249ba0c2c17160e8a028e26f51b23eaa66900a45a588ebbf70d87742"
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -1891,10 +1827,6 @@ hash = "b54cd94393754928944a5705e3c3c783144efa6541231895482eb3e031834605"
 [[files]]
 file = "config/toms_storage-server.toml"
 hash = "651be2527df4e2cfb49c9a93789b7aa2730e146745808bc1931b37db15a6d22f"
-
-[[files]]
-file = "config/tracks-server-1.toml.bak"
-hash = "e7d06e98aee80706a60a8e54887c8c37395103a98c33d03c86f986bb184dfe9f"
 
 [[files]]
 file = "config/tracks-server.toml"
@@ -1951,10 +1883,6 @@ hash = "1890069f63baa9eca78bf5013ea591d70f8a29eb8d95437b4094b6de4b14abd1"
 [[files]]
 file = "config/visualworkbench-common.toml"
 hash = "db3a2a559ddbdb5a40c2e7e1b3afd88dd5def2fd35c0af17a1ba4bb967d9be88"
-
-[[files]]
-file = "config/voxy-client-1.toml.bak"
-hash = "462f94d367836c36d2fa811f73ccb17645b1f8eab8e8ab394ce6380aa7b7cb96"
 
 [[files]]
 file = "config/voxy-client.toml"
@@ -2053,10 +1981,6 @@ file = "config/zfastnoise.mixin.properties"
 hash = "032a90eb3303c1fda0c0f0031a53e1e74e274a2ab66e9b77d873246cddbbe7dc"
 
 [[files]]
-file = "emi.json"
-hash = "9e08378a8ce67a2a731b4cbaba1f55a6ee6cfe1eb639f43859da96cdcb3678b1"
-
-[[files]]
 file = "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
 hash = "5f3c8d752c2e0464eca8c9527d8ffe498129fd37a2fe86a266b64c98371763b1"
 
@@ -2075,10 +1999,6 @@ hash = "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae"
 [[files]]
 file = "mods/NoRollback 2.1 (1.13-1.21.10).jar"
 hash = "d2faf88a3e3f081ea7d670d3944b71d390e28199c576ac866f4292b14df10317"
-
-[[files]]
-file = "mods/SERVER_prepare.sh"
-hash = "ef5db4847bd07d3f513f5da95308d5daa9251051505c10cdd6fcbca3c51afa19"
 
 [[files]]
 file = "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
@@ -2158,11 +2078,6 @@ metafile = true
 [[files]]
 file = "mods/autochefs-delight.pw.toml"
 hash = "6ffd3974dac599c325533619265b6d222e3243f7cd9507d78ac2ae00162498d6"
-metafile = true
-
-[[files]]
-file = "mods/automodpack.pw.toml"
-hash = "0b68fe2bdf7bc62ae4657be88ee81b925847c47a5b2816ebd458bc7da002111d"
 metafile = true
 
 [[files]]
